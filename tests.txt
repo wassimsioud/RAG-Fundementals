@@ -1,0 +1,45 @@
+T1: How long do I have to make a claim for a damaged parcel?
+ANSWER: You must submit a claim in writing within 30 days of the date DHL accepted the shipment. [1]
+SOURCES: [1] dhl_terms.pdf, page 2
+  [1] 0.874 | dhl_terms.pdf, page 2 | 7 Claims All claims must be submitted in writing to DHL within thirty (30) days from the date that DHL accepted the Shipment, failing which DHL shall 
+  [2] 0.873 | ftc_business_guide.pdf, page 10 | Are adequate records kept for each individual order demonstrating the date you received the order; the contents of and date you provided any delay opt
+  [3] 0.864 | ftc_prompt_delivery.pdf, page 1 | Enforced by the FTC, the Mail or Telephone Order Rule applies to orders placed by phone, fax, or the Internet. Your compliance can have bottom line be
+  [4] 0.863 | ftc_business_guide.pdf, page 10 | The statute of limitations on actions to enforce the Rule is three years for consumer redress and five years for civil penalties. State statutes of li
+  [5] 0.856 | ftc_business_guide.pdf, page 3 | The extra 20 days is to enable you to process the credit application. If you wish to use this provision of the Rule, you must have a reasonable basis 
+
+T2: Can DHL open and inspect my shipment without telling me?
+ANSWER: Yes. DHL may open and inspect a shipment without notice for safety, security, customs or other regulatory reasons. [1]
+SOURCES: [1] dhl_terms.pdf, page 2
+  [1] 0.872 | dhl_terms.pdf, page 2 | refuses delivery or to pay Customs Duties or other Shipment charges, DHL shall use reasonable efforts to return the Shipment to Shipper. This shall be
+  [2] 0.856 | dhl_terms.pdf, page 1 | DHL EXPRESS TERMS AND CONDITIONS OF CARRIAGE (“Terms and Conditions”) IMPORTANT NOTICE When ordering DHL’s services you, as “Shipper”, are agreeing, o
+  [3] 0.855 | dhl_terms.pdf, page 2 | 7 Claims All claims must be submitted in writing to DHL within thirty (30) days from the date that DHL accepted the Shipment, failing which DHL shall 
+  [4] 0.853 | dhl_terms.pdf, page 3 | 8 Shipment Insurance DHL may be able to arrange insurance for loss of or damage to the Shipment, covering the full value of the goods, provided that S
+  [5] 0.852 | dhl_terms.pdf, page 2 | DHL’s liability is strictly limited to direct loss and damage to a Shipment only and to the per kilogram limits in this Section 6. All other types of 
+
+T3: How long do I have to make a claim with DHL, and can a seller give a voucher instead of a refund under the FTC rule?
+ANSWER: You have 30 days from the date DHL accepted the shipment to submit a written claim【4】.  
+Under the FTC’s rule, a seller may not replace a required refund with a voucher or any other credit toward future purchases【2】.
+SOURCES: [2] ftc_business_guide.pdf, page 9 ; [4] dhl_terms.pdf, page 2
+  [1] 0.888 | ftc_business_guide.pdf, page 3 | The extra 20 days is to enable you to process the credit application. If you wish to use this provision of the Rule, you must have a reasonable basis 
+  [2] 0.887 | ftc_business_guide.pdf, page 9 | When making Rule-required refunds, you cannot substitute credit toward future purchases, credit vouchers, or scrip. 12/30/26, 2:21 AM Business Guide t
+  [3] 0.885 | ftc_business_guide.pdf, page 20 | Said offer shall be made within a reasonable time after the seller first becomes aware of its inability to ship within the applicable time set forth i
+  [4] 0.885 | dhl_terms.pdf, page 2 | 7 Claims All claims must be submitted in writing to DHL within thirty (30) days from the date that DHL accepted the Shipment, failing which DHL shall 
+  [5] 0.879 | ftc_business_guide.pdf, page 10 | The statute of limitations on actions to enforce the Rule is three years for consumer redress and five years for civil penalties. State statutes of li
+
+T4: My package arrived broken. How much time do I have to complain to DHL?
+ANSWER: 您必须在DHL接受货件之日起 30 天内以书面形式提交索赔，否则DHL将不承担任何责任。[1]
+SOURCES: [1] dhl_terms.pdf, page 2
+  [1] 0.891 | dhl_terms.pdf, page 2 | 7 Claims All claims must be submitted in writing to DHL within thirty (30) days from the date that DHL accepted the Shipment, failing which DHL shall 
+  [2] 0.874 | ftc_prompt_delivery.pdf, page 1 | Enforced by the FTC, the Mail or Telephone Order Rule applies to orders placed by phone, fax, or the Internet. Your compliance can have bottom line be
+  [3] 0.869 | ftc_business_guide.pdf, page 6 | You may use our toll-free number, (800) 555-1234, either to request that we fill your order later or to cancel it. Remember: You are required to expla
+  [4] 0.869 | ftc_business_guide.pdf, page 6 | We donʼt know when we will be able to ship it. If you donʼt want to wait, you may cancel your order and receive a prompt refund by calling our tollfre
+  [5] 0.867 | ftc_business_guide.pdf, page 16 | Then we discover that the merchandise cannot be shipped in 72 hours, but can be shipped within 30 days. Do we have to get the customerʼs agreement to 
+
+T5: How much does DHL charge to send a 5 kg parcel to Paris?
+ANSWER: The documents do not contain enough information to answer.
+SOURCES: none
+  [1] 0.843 | dhl_terms.pdf, page 2 | Payment of Customs Duties and other charges due as indicated on DHL’s website in the receiving country may be requested from Consignee prior to delive
+  [2] 0.841 | dhl_terms.pdf, page 2 | refuses delivery or to pay Customs Duties or other Shipment charges, DHL shall use reasonable efforts to return the Shipment to Shipper. This shall be
+  [3] 0.835 | dhl_terms.pdf, page 2 | Such limits shall also apply to all other forms of transportation, except where Shipments are carried only by road, when the limits below apply. For c
+  [4] 0.824 | eu_parcel_regulation.pdf, page 10 | Union) standard parcel; (m) a 1 kg (domestic and intra Union) track and trace parcel; (n) a 2 kg (domestic and intra Union) track and trace parcel; (o
+  [5] 0.824 | eu_parcel_regulation.pdf, page 3 | (14) This Regulation does not alter the definition of postal item in point 6 of Article 2 of Directive 97/67/EC or national law definitions based ther
